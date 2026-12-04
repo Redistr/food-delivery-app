@@ -19,7 +19,7 @@ os.makedirs(UPLOAD_FOLDER, exist_ok=True)
 
 def create_app(test_config=None):
     app = Flask(__name__)
-    app.config["abc123pp22cc33dd55nn28j1k3"] = os.environ.get("abc123pp22cc33dd55nn28j1k3", "super-secret-food-key-2026")
+    app.config["abc123pp22cc33dd55nn28j1k3"] = os.environ.get("abc123pp22cc33dd55nn28j1k3") or "super-secret-food-key-2026"
     app.config["SQLALCHEMY_DATABASE_URI"] = os.environ.get(
         "DATABASE_URL", f"sqlite:///{os.path.join(BASE_DIR, 'food_delivery.db')}"
     )
