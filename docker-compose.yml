@@ -4,6 +4,6 @@ services:
     ports:
       - "5000:5000"
     environment:
-      - SECRET_KEY=prod-secret-key-foodexpress
+      - SECRET_KEY=abc123pp22cc33dd55nn28j1k3
     volumes:
       - ./backend/uploads:/app/uploads
