@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FoodExpress — Быстрая доставка еды</title>
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <a href="./index.html" class="logo">🍔 FoodExpress</a>
+      <div class="nav-links" id="navLinks">
+        <a href="./index.html" class="active">Главная</a>
+        <a href="./menu.html">Меню и заказ</a>
+        <a href="./orders.html">Мои заказы</a>
+        <a href="./admin.html" id="adminNavLink" style="display:none;">Админ-панель</a>
+        <span id="authStatus"></span>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>Горячая еда за 35 минут</h1>
+      <p>Свежая пицца, сочные бургеры и авторские роллы с доставкой прямо к вашей двери. Выбирайте любимые блюда и оформляйте заказ онлайн.</p>
+      <a href="./menu.html" class="btn" style="background:#fff; color:#ff5722;">Перейти в меню</a>
+    </section>
+
+    <h2 style="margin-bottom: 1.25rem;">Популярные блюда дня</h2>
+    <div id="globalAlert" class="alert"></div>
+    <div class="grid" id="featuredDishes">
+      <p>Загрузка меню...</p>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2026 FoodExpress — Сервис доставки еды. Практическая работа по МДК.09.01.</p>
+  </footer>
+
+  <script src="./js/app.js"></script>
+</body>
+</html>
